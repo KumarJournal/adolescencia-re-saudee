@@ -660,7 +660,7 @@ function card(a) {
 }
 
 function render() {
-  const q = search.value.trim().toLowerCase();
+  const q = (search.value || "").trim().toLowerCase();
   const y = yearFilter.value || "all";
 
   const filtered = articles.filter(a =>
@@ -729,7 +729,9 @@ document.addEventListener("keydown", e => {
 document.querySelectorAll("[data-archive-year]")
   .forEach(b => b.addEventListener("click", () => {
     yearFilter.value = b.dataset.archiveYear;
-    render();
+    search.value = "";
+yearFilter.value = "all";
+render();
     document.getElementById("current")
       .scrollIntoView({behavior:"smooth"});
   }));
