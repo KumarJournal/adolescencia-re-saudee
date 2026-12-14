@@ -661,7 +661,7 @@ function card(a) {
 
 function render() {
   const q = search.value.trim().toLowerCase();
-  const y = yearFilter.value;
+  const y = yearFilter.value || "all";
 
   const filtered = articles.filter(a =>
     (y === "all" || a.year === y) &&
