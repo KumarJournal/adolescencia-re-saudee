@@ -1,6 +1,6 @@
-# Adolescncia re Saudee — Academic Journal Website Prototype
+# Adolescência e Saúde 
 
-This is a static, responsive website prototype for **Adolescncia re Saudee**. It includes:
+This is a static, responsive website prototype for **Adolescência e Saúde**. It includes:
 - Responsive homepage and navigation
 - Searchable sample article cards
 - Article detail modal with article ID, abstract, keywords and PDF link
