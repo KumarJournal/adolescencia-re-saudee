@@ -730,8 +730,7 @@ document.querySelectorAll("[data-archive-year]")
   .forEach(b => b.addEventListener("click", () => {
     yearFilter.value = b.dataset.archiveYear;
     search.value = "";
-yearFilter.value = "all";
-render();
+    render();
     document.getElementById("current")
       .scrollIntoView({behavior:"smooth"});
   }));
