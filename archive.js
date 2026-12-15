@@ -637,6 +637,102 @@ const articles = [
     "abstract": "Open the PDF file to view the document.",
     "pdf": "articles/2026/Article_2026_020.pdf",
     "demo": false
+  },
+  {
+    "id": "ARS-2026-021",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Artificial Intelligence-Based Classification",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Artificial Intelligence-Based Classification.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-022",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Beauty Beyond The Permit",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Beauty Beyond The Permit.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-023",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Comparative Evaluation of In-House and Commercial Low",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Comparative Evaluation of In-House and Commercial Low.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-024",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "From Policy Transmission",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/From Policy Transmission.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-025",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Infantile Malaria in A Non-Endemic Region",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Infantile Malaria in A Non-Endemic Region.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-026",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Predictors of Cubitus Varus",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Predictors of Cubitus Varus.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-027",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Role of Digital Library Systems in Enhancing Research Accessibility",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Role of Digital Library Systems in Enhancing Research Accessibility.pdf",
+    "demo": false
+  },
+  {
+    "id": "ARS-2026-028",
+    "year": "2026",
+    "volume": "Archive",
+    "issue": "PDF",
+    "title": "Suicidal Ideation, Psychological Distress",
+    "authors": "See full-text PDF",
+    "keywords": "2026 article",
+    "abstract": "Open the full-text PDF to view the article details.",
+    "pdf": "articles/2026/Suicidal Ideation, Psychological Distress.pdf",
+    "demo": false
   }
 ];const grid = document.getElementById("articleGrid");
 const search = document.getElementById("searchInput");
